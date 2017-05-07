@@ -4,10 +4,15 @@ This project also had a sourceforge page under the title (spellinator) but nothi
 
 ( https://sourceforge.net/projects/spellinator )
 
-Here are some pictures of one of the original printed activities:
+Here is a pictures of one of the original printed activities:
 
 ![wordboxes activity](https://a.fsdn.com/con/app/proj/spellinator/screenshots/153830.jpg/1)
 
-Here was a screen where you would enter the spelling word, the number of syllables, and use it in a sentence.  From that information, four printed activities could be made alphabetic order, wordboxes, mystery sentences, syllables.
+Here is a mock up of a screen where you would enter the spelling word, the number of syllables, and use it in a sentence.
+
+![https://sourceforge.net/p/spellinator/screenshot/188376.jpg](https://sourceforge.net/p/spellinator/screenshot/188376.jpg)
+  
+
+From the information entered, four printed activities could be made alphabetic order, wordboxes, mystery sentences, syllables.
 
 
