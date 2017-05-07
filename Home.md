@@ -13,6 +13,11 @@ Here is a mock up of a screen where you would enter the spelling word, the numbe
 ![https://sourceforge.net/p/spellinator/screenshot/188376.jpg](https://sourceforge.net/p/spellinator/screenshot/188376.jpg)
   
 
-From the information entered, four printed activities could be made alphabetic order, wordboxes, mystery sentences, syllables.
+From the information entered, four printed activities could be made:
+
+* alphabetic order
+* wordboxes
+* mystery sentences
+* syllables
 
 
